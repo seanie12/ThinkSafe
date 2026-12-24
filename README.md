@@ -1,5 +1,7 @@
 # ThinkSafe: Self-Generated Safety Alignment for Reasoning Models
 
+[NeurIPS 2026 poster (PDF)](poster.pdf)
+
 ## 🤗 Datasets & Checkpoints
 All **ThinkSafe** datasets and trained model checkpoints can be found at our [Hugging Face repository](https://huggingface.co/Seanie-lee/collections).
 
